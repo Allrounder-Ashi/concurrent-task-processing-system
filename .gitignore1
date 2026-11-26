@@ -1,0 +1,13 @@
+# Compiled executables
+tasks
+main
+
+# Object files
+*.o
+
+# Debug files
+*.dSYM/
+.vscode/
+
+# OS files
+.DS_Store
